@@ -1,0 +1,44 @@
+[
+  {
+    "id": "test-course-1",
+    "title": "Test Course Alpha",
+    "description": "A test course for unit testing the course store and tools.",
+    "domain": "Technical",
+    "difficulty": "beginner",
+    "duration_hours": 4.0,
+    "skills": ["testing", "python"],
+    "prerequisites": [],
+    "status": "active",
+    "modules": [
+      {"id": "m1", "title": "Module One", "order": 1, "duration_minutes": 30, "type": "video"},
+      {"id": "m2", "title": "Module Two", "order": 2, "duration_minutes": 45, "type": "lab"}
+    ]
+  },
+  {
+    "id": "test-course-2",
+    "title": "Test Course Beta",
+    "description": "An intermediate course covering advanced testing patterns.",
+    "domain": "Technical",
+    "difficulty": "intermediate",
+    "duration_hours": 6.0,
+    "skills": ["testing", "automation"],
+    "prerequisites": ["test-course-1"],
+    "status": "active",
+    "modules": [
+      {"id": "m1", "title": "Advanced Patterns", "order": 1, "duration_minutes": 60, "type": "video"},
+      {"id": "m2", "title": "Practice Lab", "order": 2, "duration_minutes": 90, "type": "lab"}
+    ]
+  },
+  {
+    "id": "test-course-3",
+    "title": "Leadership Essentials",
+    "description": "A draft course about leadership skills.",
+    "domain": "Leadership",
+    "difficulty": "beginner",
+    "duration_hours": 3.0,
+    "skills": ["leadership", "communication"],
+    "prerequisites": [],
+    "status": "draft",
+    "modules": []
+  }
+]

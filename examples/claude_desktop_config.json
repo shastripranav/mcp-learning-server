@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "learning": {
+      "command": "python",
+      "args": ["-m", "mcp_learning_server"],
+      "env": {
+        "MCP_LRS_ENDPOINT": "http://localhost:8080/xapi/",
+        "MCP_LRS_USERNAME": "your-key",
+        "MCP_LRS_PASSWORD": "your-secret",
+        "MCP_SCORM_STORAGE_PATH": "./scorm_packages",
+        "MCP_COURSE_DB_PATH": "./data/courses.db"
+      }
+    }
+  }
+}

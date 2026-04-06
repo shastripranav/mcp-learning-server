@@ -1,0 +1,130 @@
+[
+  {
+    "id": "stmt-001",
+    "actor": {
+      "objectType": "Agent",
+      "name": "John Smith",
+      "mbox": "mailto:john.smith@company.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/completed",
+      "display": {"en-US": "completed"}
+    },
+    "object": {
+      "objectType": "Activity",
+      "id": "https://example.com/courses/tech-python-101",
+      "definition": {
+        "name": {"en-US": "Python Fundamentals"},
+        "type": "http://adlnet.gov/expapi/activities/course"
+      }
+    },
+    "result": {
+      "score": {"scaled": 0.85, "raw": 85, "max": 100},
+      "completion": true,
+      "success": true,
+      "duration": "PT8H30M"
+    },
+    "timestamp": "2026-02-15T14:30:00Z"
+  },
+  {
+    "id": "stmt-002",
+    "actor": {
+      "objectType": "Agent",
+      "name": "John Smith",
+      "mbox": "mailto:john.smith@company.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/initialized",
+      "display": {"en-US": "initialized"}
+    },
+    "object": {
+      "objectType": "Activity",
+      "id": "https://example.com/courses/tech-cloud-fundamentals",
+      "definition": {
+        "name": {"en-US": "Cloud Computing Fundamentals"},
+        "type": "http://adlnet.gov/expapi/activities/course"
+      }
+    },
+    "timestamp": "2026-03-01T09:00:00Z"
+  },
+  {
+    "id": "stmt-003",
+    "actor": {
+      "objectType": "Agent",
+      "name": "John Smith",
+      "mbox": "mailto:john.smith@company.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/completed",
+      "display": {"en-US": "completed"}
+    },
+    "object": {
+      "objectType": "Activity",
+      "id": "https://example.com/courses/comp-data-privacy",
+      "definition": {
+        "name": {"en-US": "Data Privacy and GDPR Essentials"},
+        "type": "http://adlnet.gov/expapi/activities/course"
+      }
+    },
+    "result": {
+      "score": {"scaled": 0.92, "raw": 92, "max": 100},
+      "completion": true,
+      "success": true,
+      "duration": "PT3H"
+    },
+    "timestamp": "2026-01-20T16:45:00Z"
+  },
+  {
+    "id": "stmt-004",
+    "actor": {
+      "objectType": "Agent",
+      "name": "Jane Doe",
+      "mbox": "mailto:jane.doe@company.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/completed",
+      "display": {"en-US": "completed"}
+    },
+    "object": {
+      "objectType": "Activity",
+      "id": "https://example.com/courses/tech-python-101",
+      "definition": {
+        "name": {"en-US": "Python Fundamentals"},
+        "type": "http://adlnet.gov/expapi/activities/course"
+      }
+    },
+    "result": {
+      "score": {"scaled": 0.78, "raw": 78, "max": 100},
+      "completion": true,
+      "success": true,
+      "duration": "PT10H"
+    },
+    "timestamp": "2026-02-28T11:00:00Z"
+  },
+  {
+    "id": "stmt-005",
+    "actor": {
+      "objectType": "Agent",
+      "name": "Jane Doe",
+      "mbox": "mailto:jane.doe@company.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/attempted",
+      "display": {"en-US": "attempted"}
+    },
+    "object": {
+      "objectType": "Activity",
+      "id": "https://example.com/courses/ds-machine-learning",
+      "definition": {
+        "name": {"en-US": "Machine Learning Essentials"},
+        "type": "http://adlnet.gov/expapi/activities/course"
+      }
+    },
+    "result": {
+      "score": {"scaled": 0.55, "raw": 55, "max": 100},
+      "completion": false,
+      "duration": "PT4H"
+    },
+    "timestamp": "2026-03-10T13:20:00Z"
+  }
+]
