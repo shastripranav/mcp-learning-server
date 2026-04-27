@@ -18,7 +18,7 @@ The MCP ecosystem has servers for databases, CRMs, and DevOps — but enterprise
 ### Install
 
 ```bash
-cd projects/mcp-learning-server
+cd mcp-learning-server
 pip install -e .
 ```
 
