@@ -1,5 +1,7 @@
 # MCP Learning Server
 
+[![CI](https://github.com/shastripranav/mcp-learning-server/actions/workflows/ci.yml/badge.svg)](https://github.com/shastripranav/mcp-learning-server/actions/workflows/ci.yml)
+
 MCP server connecting MCP clients to SCORM packages, xAPI analytics, and enterprise course catalogs.
 
 The MCP ecosystem has servers for databases, CRMs, and DevOps — but enterprise learning platforms remain unrepresented. This server fills that gap by exposing SCORM package management, xAPI learning analytics, and course catalog operations through the [Model Context Protocol](https://modelcontextprotocol.io/).
