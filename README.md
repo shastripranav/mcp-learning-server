@@ -58,6 +58,33 @@ Add to your Claude Desktop MCP config (`~/Library/Application Support/Claude/cla
 
 ## Architecture
 
+```mermaid
+flowchart TB
+    subgraph Clients["MCP Clients"]
+        Claude[Claude Desktop]
+        OtherStdio[Other stdio clients]
+        HTTPClient[HTTP / web clients]
+    end
+
+    Claude -->|stdio| Server
+    OtherStdio -->|stdio| Server
+    HTTPClient -->|streamable-http| Server
+
+    Server[MCP Learning Server]
+
+    Server --> SCORM[SCORM Tools<br/>parse, metadata, list SCOs, launch URL]
+    Server --> XAPI[xAPI Analytics<br/>statements, progress, completion, skill gaps, activity]
+    Server --> Catalog[Course Catalog<br/>list, details, search, recommend]
+    Server --> Resources[MCP Resources<br/>4 read-only resources]
+
+    SCORM --> Packages[(SCORM zip<br/>packages)]
+    XAPI --> Store[(xAPI LRS<br/>external, via httpx)]
+    Catalog --> CourseDB[(Course catalog<br/>SQLite, 25 seeded courses)]
+
+    classDef tool fill:#eef,stroke:#447,stroke-width:1px
+    class SCORM,XAPI,Catalog,Resources tool
+```
+
 ```
 ┌──────────────────────────────────────────────────┐
 │                    MCP Client                     │
